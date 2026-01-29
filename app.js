@@ -1,4 +1,4 @@
-const API_URL = "https://script.google.com/macros/s/AKfycbwUkNPE96UsxLxeBw8LLQ5PI8YkJeq2e5idx8v7dqjuBqtpy8Itlpga1L3ySjZAX7of/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbyMi5EN-lRAT5cfe-T0kz2hMUUSgDE7EKxsB73H5eZaL1qTKWobHy-_r_ig06odkUZo/exec";
 
 const wordEl = document.getElementById("word");
 const metaEl = document.getElementById("meta");
